@@ -13,7 +13,7 @@ A complete, reproducible data analysis, machine learning, and interactive Stream
 
 * **Academic Level:** Fourth Year
 
-* **GitHub Repository:** `[Add Your Actual GitHub Repository URL Here]`
+* **GitHub Repository:** (https://github.com/DalalFarghaly/DataMiningApp/)`
 
 ## Project Overview
 
@@ -54,7 +54,7 @@ Five derived columns are present in `diabetes_newDataSet1.csv`:
 ```
 diabetes-prediction-project/
 ├── Diabetes_Prediction_Project_English.ipynb   # Full analysis, EDA, modeling & evaluation notebook
-├── app .py                                     # Dynamic, dataset-independent Streamlit web app
+├── app3.py                                     # Dynamic, dataset-independent Streamlit web app
 ├── diabetes_newDataSet1.csv                    # Original dataset
 ├── ProjectDocumentation.pdf                    # Formal PDF project report (13 pages, with live app screenshots)
 ├── Diabetes_Prediction_Presentation.pptx       # Presentation slides (18 slides, watermark-free, with live app screenshots)
